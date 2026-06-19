@@ -32,7 +32,7 @@ def main():
         else:
             continue
     content += """\n3. Nhân sự có overload không? 
-        - NONE"""
+    - NONE"""
     s = process_sheet_other(sheet=constants.sheet_other)
     content += s
     with open(constants.template_report, "w", encoding="UTF-8") as file:
