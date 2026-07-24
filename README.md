@@ -4,7 +4,7 @@
 
 **Export SK Report** is a simple Python automation tool that generates a project status report from an Excel workbook.
 
-The application reads data from predefined worksheets in `skylark_report.xlsx`, extracts project progress, issues, and additional notes, then generates a formatted text report (`template.txt`) containing:
+The application reads data from predefined worksheets in `skylark_report.xlsx`, extracts project progress, issues, and additional notes, then generates a formatted text report (`template.md`) containing:
 
 * Project overview and current status
 * Current tasks and next plans
