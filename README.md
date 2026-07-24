@@ -53,7 +53,7 @@ project-root/
 ├── docs/
 │   ├── report_xlsx/
 │   │   └── skylark_report.xlsx
-│   └── template.txt
+│   └── template.md
 │
 ├── main.py
 ├── pyproject.toml
@@ -104,7 +104,7 @@ After execution:
 1. A report file will be generated at:
 
 ```text
-docs/template.txt
+docs/template.md
 ```
 
 2. The generated report will be automatically opened using the default text editor on Windows.
@@ -120,7 +120,7 @@ Extract Status & Issues
       ↓
 Generate Report Content
       ↓
-Write template.txt
+Write template.md
       ↓
 Open Report File
 ```
