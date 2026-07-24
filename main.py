@@ -1,6 +1,6 @@
 import os
 import re
-from datetime import datetime
+from datetime import UTC, datetime
 
 import openpyxl
 
@@ -20,7 +20,7 @@ wb = openpyxl.load_workbook(constants.path, data_only=True)
 
 def main():
     sheets = wb.sheetnames
-    content = f"""**Project Status Report [{datetime.now().strftime("%Y-%m-%d")}]**
+    content = f"""**Project Status Report [{datetime.now(tz=UTC).strftime("%Y-%m-%d")}]**
 
 **1. Overview:**
 """
