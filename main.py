@@ -53,7 +53,8 @@ def process_report_sheet(sheet: str, no=str) -> str:
                 - Công việc đang làm : {break_lines_text(doing)}
                 - Plan tiếp theo : {break_lines_text(next_plan)}
                 - Nhân sự : {break_lines_text(member)}
-                - Tiến độ tổng thể: {break_lines_text(match_dutedate_txt)}"""
+                - Tiến độ tổng thể: {break_lines_text(match_dutedate_txt)}
+                """
 
 
 def process_sheet_issues(sheet: str):
